@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+python-dotenv
+email-validator
+APScheduler>=3.10,<4
+httpx
+PyJWT
+pwdlib[argon2]
+aiosmtplib
